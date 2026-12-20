@@ -20,7 +20,7 @@ https://forums.unraid.net/topic/77838-anyone-ecodms-got-running/?tab=comments#co
 @laest - Thank you</Overview>
   <Category>Cloud: Productivity:</Category>
   <WebUI>http://[IP]:[PORT:8080]</WebUI>
-  <Icon>https://secure.gravatar.com/avatar/b52fd0ed66fae9aa9a4d71a1f5dae83c.jpg</Icon>
+  <Icon>https://raw.githubusercontent.com/A75G/docker-templates/master/images/ecodms-icon.png</Icon>
   <Description>ecoDMS 18.09 (apu) Full Installation - Document Management System (DMS) - Audit-compliant archive for scanning, archiving, managing and retrieving all data and documents.&#xD;
 &#xD;
 To use ecoDMS you need to do the following steps after installing the container:  &#xD;
